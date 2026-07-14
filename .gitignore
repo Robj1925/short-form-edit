@@ -1,0 +1,13 @@
+# bootstrapped python environments (rebuilt automatically on first run)
+scripts/venv/
+scripts/parakeet-venv/
+
+# transcript caches live next to your videos, but just in case
+elevenlabs-transcription.json
+elevenlabs-transcription.txt
+
+# os cruft
+.DS_Store
+._*
+__pycache__/
+*.pyc
